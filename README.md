@@ -32,8 +32,8 @@ The active learner dashboard demonstrating the core backend logic. The "Recommen
 
 ## Project Structure
 
-```text
-.
+```
+Online Learning And Course Recommendation Platform
 ├── client
 │   ├── public
 │   │   ├── favicon.svg
@@ -76,8 +76,66 @@ The active learner dashboard demonstrating the core backend logic. The "Recommen
 │   └── server.js
 ├── .gitignore
 └── README.md
+```
+
+## Installation and Setup
+
+### Prerequisites
+
+* Node.js installed
+* A local MongoDB instance or a MongoDB Atlas connection string
+
+### 1. Clone the Repository
+
+```bash
+git clone <repository-url>
+cd "Online Learning And Course Recommendation Platform"
 
 ```
+
+### 2. Backend Setup
+
+Navigate to the server directory and install dependencies:
+
+```bash
+cd server
+npm install
+
+```
+
+Create a `.env` file in the `server` directory using the provided example:
+
+```bash
+cp .env.example .env
+
+```
+
+Update the `.env` file with your specific `MONGO_URI` and `JWT_SECRET`.
+
+Start the backend server:
+
+```bash
+npm run dev
+
+```
+
+### 3. Frontend Setup
+
+Open a new terminal window, navigate to the client directory, and install dependencies:
+
+```bash
+cd client
+npm install
+
+```
+
+Start the Vite development server:
+
+```bash
+npm run dev
+
+```
+
 
 ## Installation and Setup
 
